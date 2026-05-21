@@ -64,9 +64,78 @@
         </address>
     </section>
 
+    <section>
+        <h2>Contact Form</h2>
+        <form id="contactform">
+            <div>
+                <label for="fullname">FullName:</label><br>
+                <input type="text" id="fullname" name="fullname" placeholder="enter your fullname" required>
+            </div>
+
+            <br>
+
+             <div>
+                <label for="email">Email Adress:</label><br>
+                <input type="email" id="email" name="email" placeholder="enter your emailid" required>
+            </div>
+
+            <br>
+
+             <div>
+                <label for="phone">Phone Number:</label><br>
+                <input type="tel" id="phone" name="phone" placeholder="enter your PhoneNumber" required>
+            </div>
+
+            <br>
+
+             <div>
+                <label for="subject">Subject</label><br>
+                <input type="text" id="sub" name="sub" placeholder="enter your subject" required>
+            </div>
+            
+            <br>
+
+            <div>
+                <label for="message">Message:</label><br>
+                <textarea id="message" name="message" rows="5" placeholder="Write your message here..." required></textarea>
+            </div>
+
+            <br>
+
+            <button type="submit">submit</button>
+            <button type="reset">reset</button>
+
+
+        </form>
+    </section>
+
     <footer>
         <p>© 2026 Krishna Shukla. All Rights Reserved</p>
     </footer>
 
+    <script>
+        const form=document.getElementById("contactform");
+
+        form.addEventListener("submit", function(event)
+        {
+            event.preventDefault();
+
+            let fullName=document.getElementById("fullname").value;
+            let email=document.getElementById("email").value;
+            let phone=document.getElementById("phone").value;
+            let subject=document.getElementById("sub").value;
+            let message=document.getElementById("message").value;
+
+            console.log("Fullname:"+ fullName);
+             console.log("email:"+ email);
+              console.log("phone:"+ phone);
+               console.log("subject:"+ subject);
+                console.log("message:"+ message);
+
+        });
+
+
+        
+    </script>
 </body>
 </html>
